@@ -51,21 +51,21 @@ const Dashboard = () => {
               <h3>View Products</h3>
               <p>Browse and manage your product catalog</p>
             </Link>
-            <div className="action-card">
-              <div className="action-icon">➕</div>
-              <h3>Add Product</h3>
-              <p>Add a new product to your inventory</p>
-            </div>
-            <div className="action-card">
+            <Link to="/voice-demo" className="action-card">
+              <div className="action-icon">🎙️ </div>
+              <h3>Voice Demo</h3>
+              <p>Experience realistic text-to-speech with AI-powered voices</p>
+            </Link>
+            <Link to="/reports" className="action-card">
               <div className="action-icon">📊</div>
               <h3>View Reports</h3>
               <p>Check your sales and analytics</p>
-            </div>
-            <div className="action-card">
+            </Link>
+            <Link to="/settings" className="action-card">
               <div className="action-icon">⚙️</div>
               <h3>Settings</h3>
               <p>Configure your account preferences</p>
-            </div>
+            </Link>
           </div>
         </div>
       </div>
