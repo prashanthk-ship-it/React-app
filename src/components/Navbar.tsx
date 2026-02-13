@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { useNavigate } from 'react-router-dom';
+import { useNavigate, useLocation } from 'react-router-dom';
 import ThemeToggleIcon from './ThemeToggleIcon';
 import UserProfileDropdown from './UserProfileDropdown';
 import ConfirmModal from './ConfirmModal';
@@ -12,6 +12,7 @@ const Navbar = () => {
   const [showLogoutModal, setShowLogoutModal] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
   const navigate = useNavigate();
+  const location = useLocation();
 
   useEffect(() => {
     const email = localStorage.getItem('userEmail');
